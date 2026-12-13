@@ -19,4 +19,4 @@ Site de portfólio da **Brigalice**, brigadeiria gourmet. É a página do link n
 
 Com o repositório público, vá em **Settings → Pages**, escolha *Deploy from a branch*, branch `main` e pasta `/ (root)`. O site fica em `https://gabrielpdasilva.github.io/brigalice-portfolio/`.
 
-Encomendas: WhatsApp (11) 94800-2684.
+Encomendas: WhatsApp (11) 92741-8552.
